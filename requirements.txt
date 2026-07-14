@@ -1,0 +1,9 @@
+chainlit==1.1.304
+langchain-groq
+langgraph
+langchain-core
+faiss-cpu
+langchain-community
+langchain-huggingface
+sentence-transformers
+python-dotenv

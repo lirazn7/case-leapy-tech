@@ -1,0 +1,9 @@
+# Variáveis de ambiente
+.env
+
+# Banco de dados local (vamos gerar na nuvem)
+leapy_knowledge_db/
+
+# Arquivos de cache do Python
+__pycache__/
+*.pyc

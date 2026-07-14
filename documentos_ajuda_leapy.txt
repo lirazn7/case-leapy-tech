@@ -1,0 +1,34 @@
+====================================================
+MÓDULO: FINANCEIRO E REEMBOLSOS (Ref: RE01)
+====================================================
+Título: Política Geral de Cancelamento e Reembolso do Fellowship
+Última Atualização: Janeiro de 2026
+Autor: Departamento de Operações Financeiras Leapy
+
+Regra Geral de Desistência:
+Os clientes e participantes ativos da plataforma Leapy têm o direito garantido de solicitar o cancelamento da assinatura técnica com reembolso integral (100% do valor pago) em até 7 (sete) dias corridos. Este prazo começa a contar a partir do momento exato da ativação técnica da conta ou da confirmação de pagamento do fellowship (o que ocorrer primeiro).
+
+Procedimento para Solicitação:
+1. O cliente deve enviar a solicitação formal de reembolso através do painel de suporte de CS ou diretamente pelo e-mail financeiro@leapy.com.
+2. O analista de CS responsável deve validar se a solicitação está dentro da janela de 7 dias através do log de transações do Admin.
+3. Se estiver dentro do prazo, o reembolso deve ser aprovado no gateway de pagamento.
+4. O prazo regulamentar para que o estorno/crédito seja efetivamente processado e apareça na conta ou fatura do cliente é de até 5 (cinco) dias úteis.
+
+Casos Excepcionais (Fora do Prazo):
+Solicitações recebidas após o 8º dia corrido não terão direito ao reembolso integral. Nesses casos, o CS deve oferecer uma carta de crédito interna proporcional ao período restante ou encaminhar o caso para análise da diretoria financeira através de ticket Nível 3.
+
+====================================================
+MÓDULO: TÉCNICO E ERROS DE INFRAESTRUTURA (Ref: INFRA04)
+====================================================
+Título: Resolução de Instabilidades e Erro Crítico 500 no Painel
+Última Atualização: Março de 2026
+Autor: Time de Engenharia de Confiabilidade (SRE)
+
+Diagnóstico de Erro 500 (Internal Server Error):
+O Erro 500 ocorre quando o servidor principal do painel da Leapy não consegue processar uma requisição devido a uma falha interna, quebra de comunicação com o banco de dados ou indisponibilidade de microsserviços de autenticação.
+
+Procedimento de Contingência para o Time de CS:
+1. Verificação de Status Inicial: O analista de CS deve primeiro acessar o painel interno de monitoramento (status.leapy.com) para verificar se a API de infraestrutura global está oscilando ou fora do ar.
+2. Limpeza de Cache Local: Instrua o cliente a tentar acessar o painel utilizando uma janela anônima no navegador ou realizar a limpeza completa de cache e cookies. Muitas vezes tokens de sessão antigos corrompidos disparam o erro 500 no lado do cliente.
+3. Escalonamento Urgente: Se o erro persistir em janela anônima e o monitor global indicar oscilação, o CS deve abrir imediatamente um chamado de alta prioridade (P1) no Jira Service Management, direcionando para a fila de "SRE & DevOps".
+4. Comunicação de Crise: Envie uma mensagem padrão acalmando o cliente, informando que o time de engenharia já está ciente e trabalhando ativamente na correção, com previsão de normalização em até
